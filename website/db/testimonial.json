@@ -1,0 +1,27 @@
+[
+   {
+        "id": "testimonial_id_01",
+        "description": "This product changed my life! Highly recommend it to everyone.",
+        "heading": "Jane Doe Doe Doe",
+        "designation": "CEO, Tech Innovations",
+        "adminPhotoUrl": "../../assets/images/person-3.jpg",
+        "userPhotoUrl": "assets/images/person-3.jpg"
+    },
+    {
+        "id": "testimonial_id_02",
+        "description": "Excellent service and fantastic results. Will definitely use again!",
+        "heading": "John Smith",
+        "designation": "Marketing Director, Creative Agency",
+        "adminPhotoUrl": "../../assets/images/person-4.jpg",
+        "userPhotoUrl": "assets/images/person-4.jpg"
+    },
+    {
+        "id": "testimonial_id_03",
+        "description": "A truly wonderful experience from start to finish.",
+        "heading": "Emily John",
+        "designation": "Freelancer",
+        "adminPhotoUrl": "../../assets/images/person-5.jpg",
+        "userPhotoUrl": "assets/images/person-5.jpg"
+    }
+]
+  

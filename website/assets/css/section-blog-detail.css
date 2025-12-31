@@ -1,0 +1,194 @@
+.blogInnerWrapper{
+}
+.blogInnerWrapper{
+    display: flex;
+    flex-direction: column;
+    max-width: 1024px;
+    margin: 0 auto  ;
+    /* width: 66.66666666666667%; */
+}
+
+.blogInnerWrapper ul{
+    padding-bottom: 20px;
+}
+.blogInnerWrapper h2{
+    font-size: 36px;
+    line-height: 46px;
+    padding-bottom: 20px;
+    font-weight: 400;
+}
+
+.blogInnerWrapper p{
+    line-height: 38px;
+    padding-bottom: 13px;
+}
+.blogInnerWrapper ul li a{
+    padding: 0 20px;
+}
+.blogInnerWrapper ul li a{
+
+}
+.blogInnerWrapper .subHeadingWrapper{
+    position: relative;
+    padding: 95px 50px 70px;
+    display: flex;
+    justify-content: right;
+}
+.blogInnerWrapper .subHeadingWrapper::before{
+    content: "";
+    background: url(../images/blockcode2.png) no-repeat;
+    position: absolute;
+    width: 138px;    
+    height: 115px;  
+    top: 95px;
+    left: 50px;
+}
+.blogInnerWrapper .subHeading{
+    width: 742px;
+    font-size: 36px;
+    line-height: 49px;
+    color: #434343;
+}
+
+.linksWrapper{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+}
+
+.linksWrapper .lhs{
+    display: flex;
+    align-items: center;
+}
+
+.linksWrapper .lhs p{
+    padding: 0;
+}
+
+.linksWrapper .lhs ul{
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+.linksWrapper .rhs{
+    display: flex;
+    align-items: center;
+}
+
+.linksWrapper .lhs ul li{
+    padding: 12 24px;
+}
+
+
+
+
+
+.blogInnerWrapper .blogMeta li{
+    margin: 0 30px;
+}
+.blogInnerWrapper .blogMeta li a{
+    position: relative;
+}
+.blogInnerWrapper .blogMeta li a::before{
+    position: absolute;
+    content: "";
+    width: 40px;
+    height: 40px;
+    left: -30px;
+    top: -11px;
+}
+
+.blogInnerWrapper .blogMeta li .folder::before{
+    background: url(../images/category-svgrepo-com.svg) no-repeat center /14px;
+}
+.blogInnerWrapper .blogMeta li .clock::before {
+    background: url(../images/clock-svgrepo-com.svg) no-repeat center /14px;
+}
+.blogInnerWrapper .blogMeta li .adminIcon::before {
+    background: url(../images/user.svg) no-repeat center /14px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.linksWrapper .rhs{
+    display: flex;
+    align-items: center;
+}
+.linksWrapper .rhs p{
+    padding: 0;
+    padding-right: 20px;
+}
+.linksWrapper .rhs ul{
+    padding: 0;
+}
+.linksWrapper .rhs ul li{
+    padding-right: 8px;
+    display: flex;
+}
+.linksWrapper .rhs ul li a{
+    position: relative;
+    padding: 20px;
+    width: 40px;
+    background-color: var(--lightGreen);
+    border-radius: 30px;
+}
+.linksWrapper .rhs ul li a:hover{
+    background-color: var(--background);
+}
+.linksWrapper .rhs ul li a::before{
+    position: absolute;
+    content: "";
+    width: 40px;
+    height: 40px;
+    left: 0;
+    top: 0;
+}
+.linksWrapper .rhs ul li .faceBook::before{
+    background: url(../images/facebook-176-svgrepo-com.svg) no-repeat center /14px;
+}
+.linksWrapper .rhs ul li .twitter::before {
+    background: url(../images/twitter-svgrepo-com.svg) no-repeat center /14px;
+}
+.linksWrapper .rhs ul li .instagram::before {
+    background: url(../images/instagram-logo-svgrepo-com.svg) no-repeat center /14px;
+}
+.linksWrapper .rhs ul li .linkedin::before {
+    background: url(../images/linkedin-rounded-svgrepo-com.svg) no-repeat center /14px;
+}
+
+.blogS7InnerWrapper ul{
+    margin: 0 -12px;
+}
+
+
+
+
+
+
+
+
+
+@media only screen and (max-width: 1280px) {
+    .blogInnerWrapper .lhs h1{
+        font-size: 38px;        
+        line-height: 46px;
+    }
+}
+
+@media only screen and (max-width: 1080px) {
+}
+@media only screen and (max-width: 980px) {
+}
+@media only screen and (max-width: 760px) {
+}
+@media only screen and (max-width:560px) {
+}

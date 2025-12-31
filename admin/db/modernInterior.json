@@ -1,0 +1,28 @@
+{
+    "introduction": {
+        "heading": "We Help You Make Modern Interior Design",
+        "description": "Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus et netus et malesuada",
+        "link1Url": "link 1 url",
+        "link1Title": "url 1"
+    },
+    "list":[
+        {
+            "id": "modernInterior_id_01",
+            "description": "Donec vitae odio quis nisl dapibus malesuada"
+        },
+       {
+            "id": "modernInterior_id_02",
+            "description": "Donec vitae odio quis nisl dapibus malesuada"
+        },
+        {
+            "id": "modernInterior_id_03",
+            "description": "Donec vitae odio quis nisl dapibus malesuada"
+        },
+        {
+            "id": "modernInterior_id_04",
+            "description": "Donec vitae odio quis nisl dapibus malesuada"
+        }
+    ]
+      
+}
+

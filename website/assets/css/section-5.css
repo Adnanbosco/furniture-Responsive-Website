@@ -1,0 +1,71 @@
+.s5InnerWrapper{
+    padding-top: 0;
+    display: flex;
+    justify-content: center;
+}
+.s5InnerWrapper ul{
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.s5InnerWrapper ul li{
+    width: 33.333333333333333%;
+    display: flex;
+    padding: 0 12px;
+}
+.s5InnerWrapper ul li .imageWrapper{
+    position: relative;
+    padding-right: 10px;
+    display: flex;
+}
+.s5InnerWrapper ul li .imageWrapper::before{
+    position: absolute;
+    content: "";
+    padding: 50px;
+    background-color: var(--lightGreen);
+    top: 10px;
+    left: 10px;
+    border-radius: 20px;
+} 
+.s5InnerWrapper ul li .imageWrapper img{
+    width: 120px;
+    position: relative;
+}
+.s5InnerWrapper ul li .content{
+    padding-top: 16px;
+}
+.s5InnerWrapper ul li .content h3{
+    line-height: 16px;
+    padding-bottom: 8px;
+}
+.s5InnerWrapper ul li .content p{
+    padding-bottom: 10px;
+    line-height: 20px;
+    color: var(--textLightGray);
+}
+.s5InnerWrapper ul li .content a{
+    padding-bottom: 10px;
+}
+.s5InnerWrapper ul li .content a:hover{
+    color: var(--greayHover);
+}
+
+
+@media only screen and (max-width: 990px) {
+    .s5InnerWrapper ul li{
+        width: 50%;
+        padding-bottom: 30px;
+        text-align: left;
+    }
+    .s5InnerWrapper ul li .imageWrapper img{
+        height: 120px;
+    }
+    .s5InnerWrapper ul li .imageWrapper::before{
+        top: 18px;
+    }
+}
+
+@media only screen and (max-width: 760px) {
+    .s5InnerWrapper ul li{
+        width: 100%;
+    }
+}

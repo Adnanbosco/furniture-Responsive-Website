@@ -1,0 +1,23 @@
+.tabelWrapper .card{
+    box-shadow: 0rem 0.375rem 0.75rem rgba(140, 152, 164, 0.075);
+    border-radius: 12px;
+}
+.tabelWrapper .card form{
+    margin: 21px;
+}
+.tabelWrapper .card .formsHeading{
+    padding: 16px 21px;
+    border-bottom: 1px var(--blue100) solid;
+}
+.tabelWrapper .card .formsHeading h2{
+    font-size: 16px;
+}
+.tabelWrapper .card form input,.tabelWrapper .card form textarea{
+    border: 1px var(--blue100) solid;
+}
+.tabelWrapper .card form div img{
+    width: 192px;
+    border-radius: 12px;
+    display: none;
+}
+

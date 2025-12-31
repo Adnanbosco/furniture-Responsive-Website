@@ -1,0 +1,327 @@
+
+<html>
+    <body>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+        <p>“1”</p>
+
+        <!-- <form class="formWrapper1" id="contactUsForm">
+            <div class="inputWrapper half">
+                <label for="fname">First Name</label>
+                <input type="text" id="firstNameContactUs" placeholder="Enter your name">
+            </div>
+            <div class="inputWrapper half">
+                <label for="fname">Last name</label>
+                <input type="text" id="lastNameContactUs" placeholder="Enter your name">
+            </div>
+            <div class="inputWrapper full">
+                <label for="fname">Email address</label>
+                <input type="email" id="emailContactUs" placeholder="Enter your email">
+            </div>
+            <div class="inputWrapper full">
+                <label for="fname">Message</label>
+                <textarea id="textContactUs"></textarea>
+            </div>
+            <div class="inputWrapper">
+                <input type="submit" value="Submit" class="buttonForms button buttonBlack buttonBlackHover">
+            </div>
+        </form>
+
+        <form class="formWrapper" id="contactUsFormFooter">
+            <input id="nameContactUsFooter" placeholder="Enter your name" >
+            <input id="emailContactUsFooter" placeholder="Enter your email" >
+            <input type="submit" value="submit1" class="buttonForms">
+        </form> -->
+
+        <form id="myForm" onsubmit="validateForm(event)">
+            <!-- <label for="name">Name (mandatory):</label> -->
+            <input type="text" id="name" name="name">
+    
+            <!-- <label for="email">Email (mandatory):</label> -->
+            <input type="email" id="email" name="email">
+    
+            <button type="submit">Submit</button>
+        </form>
+
+    <!-- <form class="formWrapper" id="formId">
+         <div class="inputWrapper half">
+             <label for="fname">First Name</label>
+             <input type="text" id="firstNameContactUs" placeholder="Enter your name">
+         </div>
+         <div class="inputWrapper half">
+             <label for="fname">Last name</label>
+             <input type="text" id="lastNameContactUs" placeholder="Enter your name">
+         </div>
+         <div class="inputWrapper full">
+             <label for="fname">Email address</label>
+             <input type="email" id="emailContactUs" placeholder="Enter your email" />
+         </div>
+         <div class="inputWrapper full">
+             <label for="fname">Message</label>
+             <textarea id="textContactUs" ></textarea>
+         </div>
+         <div class="inputWrapper">
+             <input type="submit" value="Submit!" class="buttonForms button buttonBlack buttonBlackHover">
+         </div>
+     </form> -->
+    
+    <div class="ulWrapper">
+        <div class="criusalWrapper">  
+            <ul id="carouselWrapperS10" class="cardWrapper">
+                <li>
+                    <p>“1”</p>
+                    <img src="assets/images/person-1.png" alt="image">
+                    <h3>Maria Jones 1</h3>
+                    <span>CEO, Co-Founder, XYZ Inc.</span>
+                </li>
+                <li>
+                    <p>“2”</p>
+                    <img src="assets/images/person-1.png" alt="image">
+                    <h3>Maria Jones 2</h3>
+                    <span>CEO, Co-Founder, XYZ Inc.</span>
+                </li>
+                <li>
+                    <p>“3”</p>
+                    <img src="assets/images/person-1.png" alt="image">
+                    <h3>Maria Jones 3</h3>
+                    <span>CEO, Co-Founder, XYZ Inc.</span>
+                </li>
+            </ul>
+            <ul id="controlerS10" class="corosalIndexWrapper"></ul>
+        </div>
+    </div>
+   <script>
+
+
+       const nameborderFooter = document.getElementById('name');
+       const emailborderFooter = document.getElementById('email');
+        function validateForm(event) {
+            event.preventDefault(); // Prevent form from submitting
+            const form = document.getElementById('myForm');
+            const name = form.elements['name'].value;
+            const email = form.elements['email'].value; 
+            if (!name || !email) {
+                alert("Please enter all mendatori fields");
+                if(name == ""){
+                    nameborderFooter.classList.add("error");
+                }else{
+                    nameborderFooter.classList.remove("error");
+                }
+                if(email == ""){
+                    emailborderFooter.classList.add("error");
+                }else{
+                    emailborderFooter.classList.remove("error");
+                }
+            }else{
+                console.log('Name:', name);
+                console.log('Email:', email);
+                nameborderFooter.classList.remove("error");
+                emailborderFooter.classList.remove("error");
+                alert('Form submitted successfully!');
+                form.reset(); // Reset all form values
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    // var form = document.getElementById("formId");
+    // function submitForm(event) {
+    //     event.preventDefault();
+    //     const name = document.forms["formId"]["firstNameContactUs"].value;
+    //     const email = document.forms["formId"]["emailContactUs"].value;
+    //     const text = document.forms["formId"]["textContactUs"].value;
+    //     if(name == "" || email == "" || text == "") {
+    //         alert("Please enter all mendatori fields");
+    //     }else{
+    //         console.log(name);
+    //         console.log(email);
+    //         console.log(text);
+    //         form.reset();
+    //     }
+    // }
+    // form.addEventListener('submit', submitForm);
+
+////////// old form
+
+
+
+
+// var form = document.getElementById("contactUsForm");
+// const nameborder = document.getElementById("firstNameContactUs");
+// const emailborder = document.getElementById("emailContactUs");
+// const textborder = document.getElementById("textContactUs");
+// function contactUsFormSubmit(event) {
+//     event.preventDefault();
+//     const name = document.forms["contactUsForm"]["firstNameContactUs"].value;
+//     const lastName = document.forms["contactUsForm"]["lastNameContactUs"].value;
+//     const email = document.forms["contactUsForm"]["emailContactUs"].value;
+//     const text = document.forms["contactUsForm"]["textContactUs"].value;
+//     if(name == "" || email == "" || text == "") {
+//         alert("Please enter all mendatori fields");
+//         if(name == ""){
+//             nameborder.classList.add("error");
+//         }else{
+//             nameborder.classList.remove("error");
+//         }
+//         if(email == ""){
+//             emailborder.classList.add("error");
+//         }else{
+//             emailborder.classList.remove("error");
+//         }
+//         if(text == ""){
+//             textborder.classList.add("error");
+//         }else{
+//             textborder.classList.remove("error");
+//         }
+//     }else{
+//         console.log(name);
+//         if(lastName != ""){
+//             console.log(lastName);
+//         }
+//         console.log(email);
+//         console.log(text);
+//         form.reset();
+//         alert("form submited");
+//         nameborder.classList.remove("error");
+//         emailborder.classList.remove("error");
+//         textborder.classList.remove("error");
+//     }
+// }
+// form.addEventListener('submit', contactUsFormSubmit);
+
+
+
+
+        
+
+// forms contact us footer
+// var contactUsFormFooter = document.getElementById("contactUsFormFooter");
+// const nameborderFooter = document.getElementById("nameContactUsFooter");
+// const emailborderFooter = document.getElementById("emailContactUsFooter");
+// function contactUsFormFooterSubmit(event) {
+//     event.preventDefault();
+//     const name = document.forms["contactUsFormFooter"]["nameContactUsFooter"].value;
+//     const email = document.forms["contactUsFormFooter"]["emailContactUsFooter"].value;
+//     if(name == "" || email == "") {
+//         alert("Please enter all mendatori fields");
+//         if(name == ""){
+//             nameborderFooter.classList.add("error");
+//         }else{
+//             nameborderFooter.classList.remove("error");
+//         }
+//         if(email == ""){
+//             emailborderFooter.classList.add("error");
+//         }else{
+//             emailborderFooter.classList.remove("error");
+//         }
+//     }else{
+//         console.log(name);
+//         console.log(email);
+//         form.reset();
+//         alert("form submited");
+//         nameborderFooter.classList.remove("error");
+//         emailborderFooter.classList.remove("error");
+//     }
+// }
+// contactUsFormFooter.addEventListener('submit', contactUsFormFooterSubmit);
+
+
+    
+//////////// 6 
+//////////// 6 
+//////////// 6 
+
+function myFunctionS10(index) {
+    const image1 = document.getElementById("carouselWrapperS10").querySelectorAll("img");
+    const image = document.getElementById("carouselWrapperS10").querySelectorAll("li");
+    const carousel = document.getElementById("controlerS10").querySelectorAll("li");
+    for(let i = 0 ; i < image.length ; i++){
+        if(i == index){
+            image[i].style.display = "block";
+            image[i].style.backgroundColor = "  ";
+            image1[i].style.display = "block";
+            image1[i].style.backgroundColor = "  ";
+            carousel[i].querySelector("a").classList.add("active");
+        }else{
+            carousel[i].querySelector("a").classList.remove("active");
+            image[i].style.display = "none";
+            image1[i].style.display = "none";
+        }
+    }
+}
+const carouselImgsS10 = document.getElementById("carouselWrapperS10").querySelectorAll("li");
+const carouselS10 = document.getElementById("controlerS10");
+for(let i = 0; i < carouselImgsS10.length ; i++){
+    carouselS10.innerHTML += `<li><a href="javaScript:;" onclick="myFunctionS10(${i})"  title="title${i}" ></a></li>`
+}
+function onLoadS10() {
+    const image = document.getElementById("carouselWrapperS10").querySelectorAll("li");
+    let count = 0;
+    myFunctionS10(0);
+    setInterval(()=>{ 
+        myFunctionS10(count);
+        count++;
+        if(count == image.length){
+            count = 0;
+        }
+    },2000);
+}
+onLoadS10();
+</script>
+</body>
+</html>

@@ -1,0 +1,107 @@
+.s4InnerWrapper p{
+    color: var(--textLightGray);
+}
+.s4InnerWrapper .lhs{
+    width: 58.333333333333333%;
+    padding: 0 12px;
+    position: relative;
+    z-index: 2;
+}
+.s4InnerWrapper .lhs::before{
+    position: absolute;
+    content: "";
+    background: url(../images/dots-green.svg) center no-repeat;
+    width: 255px;
+    height: 217px;
+    top: -88px;
+    left: -90px;
+    z-index: -1;
+}
+.s4InnerWrapper .lhs .gridWrapper{
+    display: grid;
+    grid-template-columns: repeat(27, 1fr);
+    position: relative;
+}
+.s4InnerWrapper .lhs > div > div > img{
+    border-radius: 20px;
+}
+.s4InnerWrapper .lhs .gridWrapper .grid1Wrapper{
+    grid-column: 1 / span 18;
+    grid-row: 1 / span 27;
+}
+.s4InnerWrapper .lhs .gridWrapper .grid2Wrapper{
+    grid-column: 19 / span 27;
+    grid-row: 1 / span 5;
+    padding-left: 20px;
+}
+.s4InnerWrapper .lhs .gridWrapper .grid3Wrapper{
+    grid-column: 14 / span 16;
+    grid-row: 6 / span 27;
+    padding-top: 20px;
+}
+.s4InnerWrapper .rhs{
+    width: 41.66666666666667%;
+    padding: 0 12px 0 48px;
+}
+.s4InnerWrapper .rhs .rhsContentWrapper > p{
+    line-height: 28px;
+}
+.s4InnerWrapper .rhs ul{
+    padding: 24px 0;
+    line-height: 28px;
+    flex-wrap: wrap;
+}
+.s4InnerWrapper .rhs ul li{
+    width: calc(50% - 20px);
+    padding: 0 0 12px 20px;    
+    position: relative;
+}
+.s4InnerWrapper .rhs ul li{
+    padding-bottom: 12px;
+}
+.s4InnerWrapper .rhs ul li::before{
+    position: absolute;
+    content: "";
+    width: 4px;
+    height: 4px;
+    top: 8px;
+    left: 0;
+    border-radius: 50%;
+    border: 2px var(--green) solid;
+
+}
+
+@media only screen and (max-width: 990px) {
+    .s4InnerWrapper {
+        flex-direction: column-reverse;
+    }
+    .s4InnerWrapper .lhs::before{
+        display: none;
+    }
+    .s4InnerWrapper .lhs{
+        width: 100%;
+        padding-bottom: 60px;
+        height: 300px;
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        border-radius: 20px;
+    }
+    .s4InnerWrapper .rhs{
+        padding-bottom: 60px;
+        width: 100%;
+    }
+    .s4InnerWrapper .rhs ul{
+        padding: 0 12px;
+        padding-bottom: 20px;
+    }
+    .s4InnerWrapper .rhs ul li{
+        width: 50%;
+    }
+}
+
+@media only screen and (max-width:560px) {
+    .s4InnerWrapper .rhs ul li{
+        width: 100%;
+    }
+}

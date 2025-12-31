@@ -1,0 +1,122 @@
+
+
+
+
+.s9InnerWrapper{
+    align-items: center;
+    flex-direction: column;
+}
+.s9InnerWrapper ul{
+    width: 66.66666666666667%;
+    padding-bottom: 58px;
+}
+.s9InnerWrapper ul li{
+    padding: 0 12px;
+    width: 33.333333333333333%;
+}
+.s9InnerWrapper ul li a{
+    display: flex;
+    align-items: center;
+}
+.s9InnerWrapper ul li span p{
+    padding: 0;
+    margin-bottom: 16px;
+}
+/* margin: t r b l ; */
+.s9InnerWrapper ul li .imgWrapper svg{
+    margin:0 20px 24px 0;
+    fill: var(--White);
+    width: 50px;
+    height: 50px;
+    padding: 15px;
+    border-radius: 10px;
+    background: var(--green);
+}
+input[type=text], select {
+    margin-left: 0 !important;
+}
+.s9InnerWrapper form {
+    width: 66.66666666666667%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.s9InnerWrapper form input{
+    display: flex;
+    padding: 6px 12px;
+    line-height: 38px;
+    border-radius: 10px;
+}
+.s9InnerWrapper form .inputWrapper p{
+    color: red;
+    padding-bottom: 7px;
+    margin-top: -21px;
+    margin-left: auto;
+}
+.s9InnerWrapper form .inputWrapper .errorLabel{
+    background-color: red;
+    border: 1px red solid;
+    padding-left: 6px;
+    font-size: 14px;
+    display: none;
+}
+.s9InnerWrapper form .half{
+    width: 50%;
+}
+.s9InnerWrapper form .full{
+    width: 100%;
+}
+.s9InnerWrapper form .buttonForms{
+    margin: 0;
+    line-height: 22px;
+    font-size: 16px;
+    border-radius: 40px;
+    padding: 12px 30px;
+}
+.s9InnerWrapper form > div{
+    padding: 0 12px;
+    display: flex;
+    flex-direction: column;
+}
+.s9InnerWrapper form .inputWrapper label{
+    line-height: 28px;
+    font-size: 14px;
+}
+.s9InnerWrapper form .inputWrapper textarea{
+    height: 134px;
+    padding: 6px 12px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-sizing: border-box;
+    margin-bottom: 48px;
+}
+@media only screen and (max-width: 1280px) {
+    .s9InnerWrapper ul{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .s9InnerWrapper ul li{
+        width: 50%;
+        padding-bottom: 20px;
+    }
+}
+@media only screen and (max-width: 1080px) {
+    .s9InnerWrapper ul li{
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 990px) {
+    .s9InnerWrapper ul{
+        width: 100%;
+    }
+    .s9InnerWrapper form {
+        text-align: left;
+        width: 100%;
+    }
+}
+@media only screen and (max-width: 760px) {
+    .s9InnerWrapper form .half{
+        width: 100%;
+    }
+}

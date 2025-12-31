@@ -1,0 +1,91 @@
+{
+    "introduction": {
+        "heading": "Crafted with excellent material.",
+        "description": "Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique.",
+        "link1Url": "link 1 url",
+        "link1Title": "url 1"
+    },
+    "list":[
+        {
+            "id": "products_id_01",
+            "heading":"Nordic Chair",
+            "price":"$50.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-1.png",
+            "userPhotoUrl": "assets/images/product-1.png",
+            "popularProduct": false,
+            "topSellingProducts": false
+        },
+       {
+            "id": "products_id_02",
+            "heading":"Kruzo Aero Chair",
+            "price":"$78.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-2.png",
+            "userPhotoUrl": "assets/images/product-2.png",
+            "popularProduct": false,
+            "topSellingProducts": false
+        },
+       {
+            "id": "products_id_03",
+            "heading":"Ergonomic Chair",
+            "price":"$43.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-3.png",
+            "userPhotoUrl": "assets/images/product-3.png",
+            "popularProduct": false,
+            "topSellingProducts": false
+        },
+       {
+            "id": "products_id_04",
+            "heading":"GRÖNSTA",
+            "price":"$75.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-4.png",
+            "userPhotoUrl": "assets/images/product-4.png",
+            "popularProduct": true,
+            "topSellingProducts": false
+        },
+       {
+            "id": "products_id_05",
+            "heading":"KRYLBO",
+            "price":"$65.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-5.png",
+            "userPhotoUrl": "assets/images/product-5.png",
+            "popularProduct": true,
+            "topSellingProducts": false
+        },
+       {
+            "id": "products_id_06",
+            "heading":"KLINTEN",
+            "price":"$38.50",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-6.png",
+            "userPhotoUrl": "assets/images/product-6.png",
+            "popularProduct": true,
+            "topSellingProducts": true
+        },
+       {
+            "id": "products_id_07",
+            "heading":"EKENÄSET",
+            "price":"$214.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-7.png",
+            "userPhotoUrl": "assets/images/product-7.png",
+            "popularProduct": false,
+            "topSellingProducts": true
+        },
+       {
+            "id": "products_id_08",
+            "heading":"ODGER",
+            "price":"$83.00",
+            "description":"Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio",
+            "adminPhotoUrl": "../../assets/images/product-8.png",
+            "userPhotoUrl": "assets/images/product-8.png",
+            "popularProduct": false,
+            "topSellingProducts": true
+        }
+    ]
+}
+

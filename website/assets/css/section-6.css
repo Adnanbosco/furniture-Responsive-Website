@@ -1,0 +1,132 @@
+.s6InnerWrapper{
+    padding: 48px 0 112px ;
+    text-align: center;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.s6InnerWrapper h2{
+    padding-bottom: 38px;
+    line-height: 38px;
+    font-size: 32px;
+    font-weight: 500;
+}
+.s6InnerWrapper .ulWrapper{
+    display: flex;
+    justify-content: space-between;
+}
+.s6InnerWrapper .ulWrapper > div{
+    display: flex;
+    align-items: center;
+}
+.s6InnerWrapper .ulWrapper > div a{
+    background-color: var(--lightGreen);
+    border-radius: 50%;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.s6InnerWrapper .ulWrapper > .leftButton a svg{
+    margin-left: -1px;
+}
+.s6InnerWrapper .ulWrapper > .rightButton a svg{
+    margin-right: -2px;
+}
+.s6InnerWrapper .ulWrapper > div a:hover{
+    background-color: var(--green);
+}
+.s6InnerWrapper .ulWrapper > div a:hover svg{
+    background-color: var(--green);
+    fill: var(--White);
+}
+.s6InnerWrapper .ulWrapper > div a svg{
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+}
+.s6InnerWrapper .ulWrapper .cardWrapper{
+    margin: 0 auto;
+    width: 100%;
+    max-width: 880px;
+    padding: 0 12px;
+}
+.s6InnerWrapper .ulWrapper .criusalWrapper{
+    position: relative;
+}
+.s6InnerWrapper .ulWrapper .corosalIndexWrapper{
+    position: absolute;
+    width: 100%;
+    height: 20px;
+    bottom: -50px;
+    left: 0;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
+}
+.s6InnerWrapper .ulWrapper .corosalIndexWrapper li a{
+    margin: 0 5px;
+    width: 7px;
+    height: 7px;
+    background-color: #d6d6d6;
+    transition: 0.3s
+}
+.s6InnerWrapper .ulWrapper .corosalIndexWrapper li a:hover,
+.s6InnerWrapper .ulWrapper .corosalIndexWrapper li a.active{
+    background-color: var(--green);
+}
+
+.s6InnerWrapper .ulWrapper ul li > p{
+    line-height: 32px;
+    font-size: 18px;
+    color: var(--textLightGray);
+    padding-bottom: 48px;
+}
+.s6InnerWrapper .ulWrapper ul li > img{
+    margin: 0 auto;
+    margin-bottom: 20px;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.s6InnerWrapper .ulWrapper ul li > h2{
+    font-size: 14px;
+}
+.s6InnerWrapper .ulWrapper ul li > span{
+    line-height: 28px;
+    font-size: 14px;
+    padding-bottom: 16px;
+    color: var(--textLightGray);
+}
+
+/* /// services /// */
+/* .servicesS6InnerWrapper{
+    padding: 112px 0 192px 0;
+} */
+/* /// services /// */
+/* /// blog /// */
+.blogS6InnerWrapper{
+    /* padding: 112px 0 192px 0; */
+}
+/* /// blog /// */
+
+@media only screen and (max-width: 980px) {
+    .s6InnerWrapper .ulWrapper .corosalIndexWrapper li{
+        padding: 0 !important;
+    }   
+}
+
+@media only screen and (max-width:560px) {
+    .s6InnerWrapper .rhs ul li{
+        width: 100%;
+    }
+    .s6InnerWrapper .ulWrapper > .leftButton{
+        display: none;
+    }
+    .s6InnerWrapper .ulWrapper > .rightButton{
+        display: none;
+    }
+}

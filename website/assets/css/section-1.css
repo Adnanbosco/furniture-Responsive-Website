@@ -1,0 +1,131 @@
+.s1OuterWrapper{
+    background-color: var(--green);
+}
+.overflow{
+    overflow: hidden;
+}
+.s1InnerWrapper{
+    padding: 98px 0 128px 0;
+}
+.s1InnerWrapper > div{
+    padding: 0 12px;
+}
+.s1InnerWrapper .lhs{
+    width: 41.66666667%;
+}
+.s1InnerWrapper .lhs h1{
+    color: var(--White);
+}
+.s1InnerWrapper .lhs p{
+    font-weight: 400;
+    line-height: 28px;
+    padding-bottom: 24px;
+    color: var(--hoverWhite);
+    letter-spacing: 0.5px;
+}
+.s1InnerWrapper .lhs .buttonWrapper{
+    display: flex;
+}
+.s1InnerWrapper .rhs::before{
+    position: absolute;
+    content: "";
+    background: url(../images/dots-light.svg);
+    width: 255px;
+    height: 217px;
+    top: -40px;
+    right: -100px;
+    z-index: -1;
+}
+.s1InnerWrapper .rhs{
+    width: 58.33333333%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+.s1InnerWrapper .rhs img{
+    width: auto !important;
+    max-width: 780px !important;
+    display: flex;
+    margin-top: -98px;
+    margin-bottom: -240px;
+    margin-right: -30px;
+}
+
+
+/* /// blog /// */
+/* .blogS6InnerWrapper .rhs img{
+    margin-top: -82px;
+}
+.blogS6InnerWrapper .rhs{
+    height: 242px;
+}
+.blogS6InnerWrapper .rhs::before{
+    right: -88px;
+} */
+/* /// blog /// */
+
+
+
+@media only screen and (max-width: 1280px) {
+    .s1InnerWrapper .lhs h1{
+        font-size: 38px;        
+        line-height: 46px;
+    }
+    .s1InnerWrapper .rhs img{
+        min-width: 40%;
+        margin: 0;      
+        margin-top: -40px;
+        margin-bottom: -40px;
+    }
+}
+
+@media only screen and (max-width: 1080px) {
+    /* .container { */
+        /* max-width: 960px; */
+    /* } */
+}
+@media only screen and (max-width: 980px) {
+    .s1InnerWrapper {
+        padding: 0 0 60px 0;
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .s1InnerWrapper .rhs::before{
+        display: none;
+    }
+    .s1InnerWrapper .lhs{
+        width: 100%;
+    }
+    .s1InnerWrapper .rhs{
+        width: 100%;
+    }
+    .s1InnerWrapper .rhs img{
+        width: 70% !important;
+        margin: 0;   
+        padding-top: 20px;
+        /* margin: -40px 0 -40px 0; */
+        margin-top: -40px;
+        margin-bottom: -40px;
+    }
+    .s1InnerWrapper .lhs .buttonWrapper{
+        justify-content: center;
+    }
+    
+}
+
+@media only screen and (max-width: 760px) {
+    .s1InnerWrapper .rhs::before{
+        display: none;
+    }
+}
+
+
+
+@media only screen and (max-width:560px) {
+    .s1InnerWrapper .rhs img{
+        padding-bottom: 30px;
+    }
+}

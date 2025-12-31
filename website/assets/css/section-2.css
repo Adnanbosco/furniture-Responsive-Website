@@ -1,0 +1,137 @@
+.s2InnerWrapper p{
+    color: var(--textLightGray);
+}
+.s2InnerWrapper .lhs{
+    padding: 0 12px;
+    width: 25%;
+}
+.s2InnerWrapper .lhs h2{
+    font-weight: 500;
+}
+.s2InnerWrapper .lhs p{
+    line-height: 28px;
+    font-size: 14px;
+    padding-bottom: 24px;
+}
+/* margin: t r b l ; */
+.s2InnerWrapper .rhs ul{
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.s2InnerWrapper .rhs ul li{
+    display: flex;
+    justify-content: center;
+    width: 33.333333333333333%;
+    padding: 0 12px;
+    text-align: center;
+}
+.s2InnerWrapper .rhs ul li a{
+    display: block;
+    position: relative;
+    padding-bottom: 18px;
+    z-index: 2;
+}
+.s2InnerWrapper .rhs ul li a *{
+    transition: all 1s;
+}
+.s2InnerWrapper .rhs ul li a::before{
+    position: absolute;
+    content: "";
+    border-radius: 10px;
+    width: 100%;
+    bottom: 0;
+    z-index: -1;
+    transition: all 0.5s;
+    background-color: var(--lightGreen);
+    opacity: 0.2;
+    height: 0%;
+}
+.s2InnerWrapper .rhs ul li a:hover::before{
+    opacity: 1;
+    height: 71%;
+}
+.s2InnerWrapper .rhs ul li a:hover img{
+    transform: translateY(-30px);
+}
+.s2InnerWrapper .rhs ul li a p{
+    font-weight: 800;
+    color: var(--black);
+    line-height: 21px;
+    font-size: 18px;
+}
+.s2InnerWrapper .rhs ul li a img{
+    max-width: 306px;
+    padding-bottom: 30px;
+}
+.s2InnerWrapper .rhs ul li a span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--black);
+    width: 35px;
+    height: 35px;
+    margin: 0 auto;    
+    border-radius: 50%;
+    transition: all 0.5s;
+    opacity: 0;
+    position: relative;
+    bottom: -18px;
+}
+.s2InnerWrapper .rhs ul li a:hover span{
+    opacity: 1;
+    transform: translateY(17.5px);
+}
+/* /// shop /// */
+.shopS2InnerWrapper .rhs ul li{
+    display: flex;
+    justify-content: center;
+    width: 25%;
+    padding: 0 12px;
+    text-align: center;
+    margin-bottom: 48px;
+}
+/* /// shop /// */
+/* /// services /// */
+.servicesS2InnerWrapper{
+    padding-top: 0;
+}
+/* /// services /// */
+
+
+
+@media only screen and (max-width: 1080px) {
+    .s2InnerWrapper .lhs{
+        width: 33.333333333333333%;
+    }
+    /* shop */
+    .shopS2InnerWrapper .rhs ul li{
+        width: 33.333333333333333%;
+    }   
+    /* shop */
+}
+@media only screen and (max-width: 980px) {
+    .s2InnerWrapper{
+        flex-direction: column;
+        text-align: center;
+    }
+    .s2InnerWrapper .lhs{
+        width: 100%;
+        padding-bottom: 60px;
+    }
+    /* shop */
+    .shopS2InnerWrapper .rhs ul li{
+        width: 50%;
+    }   
+    /* shop */
+}
+
+
+@media only screen and (max-width: 760px) {
+    .s2InnerWrapper .lhs{
+        text-align: center;
+    }
+    .s2InnerWrapper .rhs ul li{
+        width: 100%;
+        padding-bottom: 50px;
+    }
+}

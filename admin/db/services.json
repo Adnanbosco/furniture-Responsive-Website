@@ -1,0 +1,70 @@
+{
+    "introduction": {
+        "heading": "Introduction",
+        "description": "This is a sample introduction.",
+        "link1Url": "link 1 url",
+        "link1Title": "url 1",
+        "link2Url": "link 2 url",
+        "link2Title": "url 2"
+    },
+    "list":[
+        {
+            "id": "services_id_01",
+            "heading": "Fast & Free Shipping 123",
+            "description": "Your time is valuable, and we make sure your items are shipped quickly. Most orders are processed within 24 hours and delivered right to your doorstep.",
+            "adminPhotoUrl": "../../assets/images/truck.svg",
+            "userPhotoUrl": "assets/images/truck.svg"
+        },
+       {
+            "id": "services_id_02",
+            "heading": "Easy to Shop",
+            "description": "User friendly browse our collection effortlessly with a clean and intuitive interface. Find what you need in just a few clicks!",
+            "adminPhotoUrl": "../../assets/images/bag.svg",
+            "userPhotoUrl": "assets/images/bag.svg"
+        },
+       {
+            "id": "services_id_03",
+            "heading": "24/7 Support",
+            "description": "Whether it’s day or night, our dedicated support team is just a click or call away. Have a question about a product? Need assistance with your order? We're here to help!",
+            "adminPhotoUrl": "../../assets/images/support.svg",
+            "userPhotoUrl": "assets/images/support.svg"
+        },
+       {
+            "id": "services_id_04",
+            "heading": "Hassle Free Returns",
+            "description": "you have 30 days from the date of delivery to return your item for a full refund or exchange—no questions asked!",
+            "adminPhotoUrl": "../../assets/images/return.svg",
+            "userPhotoUrl": "assets/images/return.svg"
+        },
+        {
+            "id": "services_id_01",
+            "heading": "Fast & Free Shipping 123",
+            "description": "Your time is valuable, and we make sure your items are shipped quickly. Most orders are processed within 24 hours and delivered right to your doorstep.",
+            "adminPhotoUrl": "../../assets/images/truck.svg",
+            "userPhotoUrl": "assets/images/truck.svg"
+        },
+       {
+            "id": "services_id_02",
+            "heading": "Easy to Shop",
+            "description": "User friendly browse our collection effortlessly with a clean and intuitive interface. Find what you need in just a few clicks!",
+            "adminPhotoUrl": "../../assets/images/bag.svg",
+            "userPhotoUrl": "assets/images/bag.svg"
+        },
+       {
+            "id": "services_id_03",
+            "heading": "24/7 Support",
+            "description": "Whether it’s day or night, our dedicated support team is just a click or call away. Have a question about a product? Need assistance with your order? We're here to help!",
+            "adminPhotoUrl": "../../assets/images/support.svg",
+            "userPhotoUrl": "assets/images/support.svg"
+        },
+       {
+            "id": "services_id_04",
+            "heading": "Hassle Free Returns",
+            "description": "you have 30 days from the date of delivery to return your item for a full refund or exchange—no questions asked!",
+            "adminPhotoUrl": "../../assets/images/return.svg",
+            "userPhotoUrl": "assets/images/return.svg"
+        }
+    ]
+      
+}
+

@@ -1,0 +1,35 @@
+[
+    {
+        "id": "teams_id_01",
+        "heading":"Lawson Arnold",
+        "designation":"CHAIRMAN",
+        "description":"Mr. Lawson Arnold Mirza has been a Founder and the Driving Force behind RedTape’s sustained Growth and Success since its inception. He holds a Diploma in Leather Technology from London. Having Extensive experience of more than four decades, his expertise extends across Industrial & Leather Technology and Business Management. He is responsible for the overall management of the company.",
+        "adminPhotoUrl": "../../assets/images/person_1.jpg",
+        "userPhotoUrl": "assets/images/person_1.jpg"
+    },
+    {
+        "id": "teams_id_02",
+        "heading":"Jeremy Walker",
+        "designation":"MANAGING DIRECTOR",
+        "description":"Mr. Jeremy Walker is a graduate in Science from the California State University, USA. Having a rich experience in the Field of Marketing, he has been managing the RedTape business in the pan-India market. He is managing Operations, Product Design, Development and Manufacturing. Mr. Jeremy Walker introduced the Retailing Units and Online Division in the company which helped multiply the business and expand.",
+        "adminPhotoUrl": "../../assets/images/person_2.jpg",
+        "userPhotoUrl": "assets/images/person_2.jpg"
+    },
+    {
+        "id": "teams_id_03",
+        "heading":"Patrik White",
+        "designation":"DIRECTOR",
+        "description":"Mr. Patrik White has a vast experience of Sales & Marketing over 27 years in the Fashion Industry and has been associated with the brand RedTape for almost 24 years now. He has been instrumental in ensuring that the brand is always held in high esteem in the market & is fully involved at the micro level & day to day operations. He has now been tasked with ensuring the same growth & presence of the brand RedTape in International Markets.",
+        "adminPhotoUrl": "../../assets/images/person_3.jpg",
+        "userPhotoUrl": "assets/images/person_3.jpg"
+    },
+    {
+        "id": "teams_id_04",
+        "heading":"Kathryn Ryan",
+        "designation":"DIRECTOR",
+        "description":"Ms. Kathryn Ryan is a Post Graduate (Geography) from Kurukshetra University and PGCHRM from XLRI, Jamshedpur. She has more than 20 years of experience in Human Resource management and other managerial positions. Ms. Kathryn Ryan has been with Redtape Limited (including in Mirza International Limited) for more than 13 years and is a core member of top management team.",
+        "adminPhotoUrl": "../../assets/images/person_4.jpg",
+        "userPhotoUrl": "assets/images/person_4.jpg"
+    }
+]
+
